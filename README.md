@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Daisy 👋
+I'm a Product & Data Leader passionate about building AI-powered products that solve real business problems.
+After leading AI products and multidisciplinary Data Science teams at Mercado Libre, I started building personal AI projects to deepen my understanding of modern software development and AI engineering.
+I'm particularly interested in:
+🤖 AI Products
+📊 Data & Analytics
+🚀 Product Strategy
+🧠 LLM Applications
+⚙️ AI-assisted Engineering
+🔍 Product Discovery
 
-<!--
-**daisycastillo88-alt/daisycastillo88-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured Projects
+👗 Closet AI
+An AI-assisted workflow that simplifies second-hand clothing listings by transforming garment information into structured marketplace forms.
+Status: MVP
+Current focus:
+AI-assisted data extraction
+Marketplace automation
+Product experimentation
+Currently Learning
+AI Engineering
+Multi-agent systems
+Claude Code
+Modern software architecture
+Building AI products end-to-end
